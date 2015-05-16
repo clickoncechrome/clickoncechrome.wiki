@@ -1,4 +1,4 @@
-NEW way of detecting if the ClickOnce for Chrome extension is installed:
+**NEW** way of detecting if the ClickOnce for Chrome extension is installed:
 
 ```
 // a simple global variable is available, if the extension is installed
@@ -8,7 +8,7 @@ if (typeof CLICKONCE_EXTENSION_IS_INSTALLED != 'undefined')
 }
 ```
 
-WARNING: These old methods do NOT work anymore:
+**WARNING:** These old methods do NOT work anymore:
 
 ```
 function IsClickOnceMimeSupported()
